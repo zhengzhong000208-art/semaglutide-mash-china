@@ -1,0 +1,34 @@
+id,name,model_value,distribution,source
+CO01-中,Annual drug cost,16696.68,Fixed,"Sichuan procurement notice, Dec 2025"
+CO07-中,Annual follow-up on treatment,361.2150285368777,"gamma, SD 36.5","National Health Commission, China"
+CO08-中,Surveillance ultrasound per test,120.83702951139996,"gamma, SD 24.2",Liu et al.
+CO09-中,Annual early-stage management,1398.2739716917024,"gamma, SD 280",Zhuo et al.
+CO10-中,Annual compensated cirrhosis cost,38848.65753734984,"gamma, SD 7.77e+03",Zhang et al.
+CO11-中,Annual decompensation cost,49546.01403286916,"gamma, SD 9.91e+03",Zhang et al.
+CO12-中,Annual HCC cost,65503.34170718709,"gamma, SD 1.31e+04",Zhang et al.
+EC07-中,Annual economic discount rate,0.05,Fixed,"China pharmacoeconomic guidelines, 2020"
+EFF01,"Regression, semaglutide",0.368,"beta, SD 0.0209",ESSENCE
+EFF02,"Regression, placebo",0.224,"beta, SD 0.0256",ESSENCE
+EFF06,"F2 progression, semaglutide",0.206,"beta, SD 0.0311",ESSENCE
+EFF06P,"F2 progression, placebo",0.356,"beta, SD 0.0532",ESSENCE
+EFF10-中,Persistence input,0.47,"beta, SD 0.094; overridden",Hoog et al.
+EFF12,Excess nausea incidence,0.231,"beta, SD 0.0241",ESSENCE
+NH02,F0–F1 → F2,0.1352,"beta, SD 0.0179",Abdeen et al.
+NH03,F2 → F3,0.1413,"beta, SD 0.0204",Abdeen et al.
+NH04,F3 → F4,0.095,"beta, SD 0.00969",Abdeen et al.
+NH05,F2 → F0–F1,0.081,"beta, SD 0.0128",Abdeen et al.
+NH06,F3 → F2,0.081,"beta, SD 0.0128",Abdeen et al.
+NH07,F4 → decompensation,0.0411,"beta, SD 0.00982",Abdeen et al.
+NH08,F3 → HCC,0.0034,"beta, SD 0.00158",Sanyal et al.
+NH09,F4 → HCC,0.0141,"beta, SD 0.00806",Abdeen et al.
+NH10,Decompensation → HCC,0.0711,"beta, SD 0.00855",Abdeen et al.
+NH11,Decompensation → liver death,0.0858,"beta, SD 0.00876",Abdeen et al.
+NH12,HCC → liver death,0.486,"beta, SD 0.0188",Abdeen et al.
+NH13,F4 → liver death,0.0077,"beta, SD 0.00158",Abdeen et al.
+NH15,Decompensation → transplant,0.0,Fixed,Structural assumption
+UT01-中,F0–F3 utility,0.773,"beta, SD 0.0051",Zhang et al.
+UT02-中,F4 utility,0.75,"beta, SD 0.0133",Zhang et al.
+UT03-中,Decompensation utility,0.683,"beta, SD 0.0138",Zhang et al.
+UT04-中,HCC utility,0.64,"beta, SD 0.00867",Zhang et al.
+UT07,Utility gain on treatment,0.03,"normal, SD 0.0128",Augusto et al.
+UT08,GI event disutility,0.04,"beta, SD 0.00612",Lim et al.

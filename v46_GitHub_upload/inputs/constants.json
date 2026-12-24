@@ -1,0 +1,14 @@
+{
+  "reference_cny_per_qaly": 99665.4502164394,
+  "baseline_diabetes_population": 108083203.58524683,
+  "persistence": {
+    "china": [
+      0.14778804083616914,
+      0.3803013698630137
+    ],
+    "diabetes": [
+      0.47,
+      0.6146025992232493
+    ]
+  }
+}
